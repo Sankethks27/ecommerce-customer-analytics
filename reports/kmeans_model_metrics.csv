@@ -1,0 +1,2 @@
+NumberOfClusters,NumberOfCustomers,Inertia,SilhouetteScore,DaviesBouldinScore,CalinskiHarabaszScore,Iterations
+2,4338,6476.506937053551,0.43250906819167395,0.8912650182014639,4376.832376623862,6

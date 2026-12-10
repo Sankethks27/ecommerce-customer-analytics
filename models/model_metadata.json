@@ -1,0 +1,28 @@
+{
+    "ModelName": "KMeans",
+    "NumberOfClusters": 2,
+    "RandomState": 42,
+    "Features": [
+        "Recency_Log",
+        "Frequency_Log",
+        "Monetary_Log"
+    ],
+    "OriginalFeatures": [
+        "Recency",
+        "Frequency",
+        "Monetary"
+    ],
+    "Transformation": "log1p",
+    "Scaling": "StandardScaler",
+    "SnapshotDate": "2011-12-10",
+    "ScikitLearnVersion": "1.9.1",
+    "Metrics": {
+        "NumberOfClusters": 2,
+        "NumberOfCustomers": 4338,
+        "Inertia": 6476.506937053551,
+        "SilhouetteScore": 0.43250906819167395,
+        "DaviesBouldinScore": 0.8912650182014639,
+        "CalinskiHarabaszScore": 4376.832376623862,
+        "Iterations": 6
+    }
+}

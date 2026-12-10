@@ -1,0 +1,29 @@
+{
+    "NumberOfClusters": 2,
+    "ClusterNames": {
+        "0": "C0 - High-Value Loyal Customers",
+        "1": "C1 - Inactive Customers"
+    },
+    "CustomerPersonas": {
+        "0": "High-Value Loyal Customers",
+        "1": "Inactive Customers"
+    },
+    "MarketingStrategies": {
+        "High-Value Loyal Customers": "VIP rewards and exclusive access",
+        "Loyal Customers": "Loyalty programs and cross-selling",
+        "At-Risk Candidates": "Personalized win-back campaigns",
+        "Recent Low-Frequency Customers": "Second-purchase incentives",
+        "Inactive Customers": "Low-cost reactivation campaigns",
+        "High-Spending Customers": "Premium product recommendations",
+        "Regular Customers": "Personalized offers and recommendations"
+    },
+    "MarketingPriorities": {
+        "High-Value Loyal Customers": "High",
+        "At-Risk Candidates": "High",
+        "Loyal Customers": "High",
+        "High-Spending Customers": "High",
+        "Recent Low-Frequency Customers": "Medium",
+        "Regular Customers": "Medium",
+        "Inactive Customers": "Low"
+    }
+}

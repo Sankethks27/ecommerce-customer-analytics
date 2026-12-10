@@ -1,0 +1,8 @@
+Metric,Value
+Selected K,2.0
+Overall Silhouette Score,0.43250906819167395
+Davies-Bouldin Index,0.8912650182014639
+Calinski-Harabasz Index,4376.832376623862
+Mean Random Seed ARI,1.0
+Mean Subsample ARI,0.9898910704502916
+Negative Silhouette Percentage,1.0373443983402488

@@ -1,0 +1,10 @@
+Metric,Value
+Total Customers,4338
+Total Customer Revenue,"£8,887,208.89"
+Number of ML Clusters,2
+Largest Customer Cluster,C1 - Inactive Customers
+Highest Revenue Cluster,C0 - High-Value Loyal Customers
+Highest Revenue Share,85.13%
+Highest Average Spending Cluster,C0 - High-Value Loyal Customers
+Average Silhouette Score,0.4325
+Average Model Stability ARI,1.0
